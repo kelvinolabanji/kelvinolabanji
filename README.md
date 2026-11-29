@@ -1,6 +1,5 @@
 <div align="center">
   <img src="./header.svg" width="900" height="306" alt="Kelvin Olabanji" />
-</div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvinolabanji/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kelvinolabanji@gmail.com)
@@ -12,7 +11,7 @@
 
 Computing undergraduate at the University of Namibia with an interest in software engineering, AI and open source.
 
-Currently contributing to [MetaBrainz Picard](https://github.com/metabrainz/picard).
+Currently contributing to [MusicBrainz Picard](https://github.com/metabrainz/picard).
 
 ## Tech Stack
 
@@ -31,7 +30,6 @@ Currently contributing to [MetaBrainz Picard](https://github.com/metabrainz/pica
 | [**Echo**](https://github.com/kelvinolabanji/echo) | Privacy-first semantic image search for Windows using natural language. | Python, C#, .NET, CLIP, FAISS |
 | [**SponsorSkip**](https://github.com/kelvinolabanji/sponsorskip) | AI-powered browser extension for detecting and skipping YouTube sponsorship segments. | JavaScript, Python, FastAPI, Groq |
 
-
 ## Open Source Contributions
 
 [**MetaBrainz — MusicBrainz Picard**](https://github.com/metabrainz/picard)
@@ -40,3 +38,4 @@ Currently contributing to [MetaBrainz Picard](https://github.com/metabrainz/pica
 | :--- | :--- | :--- |
 | [#3571](https://github.com/metabrainz/picard/pull/3571) | iTunes podcast metadata support | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
 | [#3606](https://github.com/metabrainz/picard/pull/3606) | Fix inconsistent whitespace handling in tagging scripts | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| [#3642](https://github.com/metabrainz/picard/pull/3642) | Show cached albums in the album pane when restoring a session | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
