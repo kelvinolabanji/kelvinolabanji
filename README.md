@@ -39,3 +39,5 @@ Currently contributing to [MusicBrainz Picard](https://github.com/metabrainz/pic
 | [#3571](https://github.com/metabrainz/picard/pull/3571) | iTunes podcast metadata support | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
 | [#3606](https://github.com/metabrainz/picard/pull/3606) | Fix inconsistent whitespace handling in tagging scripts | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
 | [#3642](https://github.com/metabrainz/picard/pull/3642) | Show cached albums in the album pane when restoring a session | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| [#3643](https://github.com/metabrainz/picard/pull/3643) | Preserve pending tag deletions when restoring a session | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| [#3661](https://github.com/metabrainz/picard/pull/3661) | Clear the previous file’s tags, cover art, and path from view when starting a new session | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
